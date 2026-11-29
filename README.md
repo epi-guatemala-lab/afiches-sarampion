@@ -18,7 +18,7 @@ actualización.
 
 - Total casos MSPAS: **34,860**
 - Total casos IGSS (vigilancia activa): **15,616**
-- Última generación: 2026-11-29 06:01 GT
+- Última generación: 2026-11-29 12:00 GT
 
 ---
 *Generado por el Portal IGSS Epidemiología.*
